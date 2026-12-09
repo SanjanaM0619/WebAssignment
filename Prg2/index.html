@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="panel" id="formPanel">
+      <header>
+        <h1>Student Registration</h1>
+        <p>Fill in all fields. Every field is required.</p>
+      </header>
+
+      <form id="regForm" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Ananya Rao" autocomplete="name">
+          <span class="err"></span>
+        </div>
+
+        <div class="field">
+          <label for="usn">USN</label>
+          <input type="text" id="usn" name="usn" placeholder="e.g. 1RV23CS001" maxlength="10">
+          <span class="err"></span>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="department">Department</label>
+            <select id="department" name="department">
+              <option value="">Select department</option>
+              <option>Computer Science</option>
+              <option>Information Science</option>
+              <option>Electronics &amp; Communication</option>
+              <option>Electrical &amp; Electronics</option>
+              <option>Mechanical</option>
+              <option>Civil</option>
+              <option>Artificial Intelligence &amp; ML</option>
+            </select>
+            <span class="err"></span>
+          </div>
+
+          <div class="field">
+            <label for="section">Section</label>
+            <select id="section" name="section">
+              <option value="">Select section</option>
+              <option>A</option><option>B</option><option>C</option><option>D</option>
+            </select>
+            <span class="err"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email ID</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+          <span class="err"></span>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" maxlength="10" inputmode="numeric" autocomplete="tel">
+          <span class="err"></span>
+        </div>
+
+        <div id="serverMsg" class="server-msg" role="alert"></div>
+        <button type="submit" id="submitBtn">Register</button>
+      </form>
+    </section>
+
+    <!-- Shown after successful submission -->
+    <section class="panel" id="resultPanel" hidden>
+      <div class="badge">Registration successful</div>
+      <h2 id="rName"></h2>
+      <p class="ref">Reference <strong id="rRef"></strong> &middot; <span id="rTime"></span></p>
+
+      <dl class="details">
+        <dt>USN</dt><dd id="rUsn"></dd>
+        <dt>Department</dt><dd id="rDept"></dd>
+        <dt>Section</dt><dd id="rSec"></dd>
+        <dt>Email ID</dt><dd id="rEmail"></dd>
+        <dt>Phone number</dt><dd id="rPhone"></dd>
+      </dl>
+
+      <div class="actions">
+        <button type="button" id="printBtn">Print</button>
+        <button type="button" id="newBtn" class="ghost">Register another student</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
