@@ -31,7 +31,7 @@ if (!in_array($section, ['A', 'B', 'C', 'D'], true))
     $errors['section'] = 'Select a section.';
 if (!filter_var($email, FILTER_VALIDATE_EMAIL))
     $errors['email'] = 'Enter a valid email address.';
-if (!preg_match('/^[6-9]\d{9}$/', $phone))
+if (!preg_match('/^\d{10}$/', $phone))
     $errors['phone'] = 'Enter a valid 10-digit phone number.';
 
 if ($errors) {

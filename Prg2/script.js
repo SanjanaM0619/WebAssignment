@@ -14,10 +14,10 @@ $(function () {
       if (!v) return "Enter your email ID.";
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return "Enter a valid email address.";
     },
-    phone: function (v) {
-      if (!v) return "Enter your phone number.";
-      if (!/^[6-9]\d{9}$/.test(v)) return "Enter a 10-digit number starting with 6–9.";
-    }
+   phone: function (v) {
+  if (!v) return "Enter your phone number.";
+  if (!/^\d{10}$/.test(v)) return "Enter a 10-digit phone number.";
+}
   };
 
   function check($el) {
