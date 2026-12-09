@@ -27,7 +27,7 @@ if (!preg_match('/^[1-9][A-Z]{2}\d{2}[A-Z]{2}\d{3}$/', $usn))
     $errors['usn'] = 'Enter a valid USN, e.g. 1RV23CS001.';
 if ($department === '')
     $errors['department'] = 'Select a department.';
-if (!in_array($section, ['A', 'B', 'C', 'D'], true))
+if (!in_array($section, ['A', 'B', 'C', 'D',], true))
     $errors['section'] = 'Select a section.';
 if (!filter_var($email, FILTER_VALIDATE_EMAIL))
     $errors['email'] = 'Enter a valid email address.';
